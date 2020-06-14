@@ -22,3 +22,7 @@ Api is reached using Retrofit, Glide is used in order to presesnt the images fro
 
 # Testing 
 Espresso is being used for UI testing 
+
+
+# YouTube
+https://youtu.be/RusP30cTu88
